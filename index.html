@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=meta22" />
+    <link rel="stylesheet" href="styles.css?v=meta23" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -102,6 +102,7 @@ Remotes.Swing.OnServerEvent:<span class="f">Connect</span>(<span class="k">funct
       <section class="showcase" aria-label="Recorded systems">
         <div class="arc" data-arc>
           <ul class="arc-track" data-arc-track>
+            <li><a href="#v-tapshot"><img decoding="async" src="https://i.ytimg.com/vi/Aiewt3Y7_7k/hqdefault.jpg" alt="TAPSHOT gameplay" width="480" height="360" /></a></li>
             <li><a href="#v-tower-defense"><img decoding="async" src="https://i.ytimg.com/vi/R-YscgGAfmg/hqdefault.jpg" alt="Tower Defense System" width="480" height="360" /></a></li>
             <li><a href="#v-golden-empire"><img decoding="async" src="https://i.ytimg.com/vi/O_ALmallG6E/hqdefault.jpg" alt="Golden Empire Framework" width="480" height="360" /></a></li>
             <li><a href="#v-hoverboard"><img decoding="async" src="https://i.ytimg.com/vi/uo0SjWHN2Og/hqdefault.jpg" alt="Hoverboard Obby Framework" width="480" height="360" /></a></li>
@@ -121,7 +122,7 @@ Remotes.Swing.OnServerEvent:<span class="f">Connect</span>(<span class="k">funct
       <section class="stats wrap" aria-label="At a glance" data-roblox-experience="10537219160">
         <dl class="stat-strip">
           <div><dt>Visits on my live game</dt><dd data-roblox-stat="visits">—</dd></div>
-          <div><dt>Recorded system demos</dt><dd>6</dd></div>
+          <div><dt>Recorded gameplay demos</dt><dd>7</dd></div>
           <div><dt>Disciplines: code, animation, build</dt><dd>3</dd></div>
           <div><dt>Projects from</dt><dd>$250</dd></div>
         </dl>
@@ -134,26 +135,36 @@ Remotes.Swing.OnServerEvent:<span class="f">Connect</span>(<span class="k">funct
           <p>Gameplay systems in Luau, recorded in-game. Press play to watch here.</p>
         </header>
 
-        <article class="feature" id="v-tower-defense">
-          <div class="player" data-video="R-YscgGAfmg" data-title="Tower Defense System">
-            <a class="player-poster" href="https://youtu.be/R-YscgGAfmg" target="_blank" rel="noreferrer" aria-label="Play Tower Defense System">
-              <img decoding="async" src="https://i.ytimg.com/vi/R-YscgGAfmg/maxresdefault.jpg" alt="Tower defense settings and player interface" width="1280" height="720" /><span class="play" aria-hidden="true"></span>
+        <article class="feature" id="v-tapshot">
+          <div class="player" data-video="Aiewt3Y7_7k" data-title="TAPSHOT gameplay">
+            <a class="player-poster" href="https://youtu.be/Aiewt3Y7_7k" target="_blank" rel="noreferrer" aria-label="Play TAPSHOT gameplay">
+              <img decoding="async" src="https://i.ytimg.com/vi/Aiewt3Y7_7k/maxresdefault.jpg" alt="TAPSHOT free-for-all round with the killed-by card, revenge nuke and respawn screen" width="1280" height="720" /><span class="play" aria-hidden="true"></span>
             </a>
           </div>
           <div class="feature-body">
-            <p class="kicker">Featured</p>
-            <h3>Tower Defense System</h3>
-            <p>Settings, unit configuration and the player interface for a tower defense game.</p>
+            <p class="kicker">Featured · Commission</p>
+            <h3>TAPSHOT</h3>
+            <p>Gameplay from TAPSHOT, a fast free-for-all Roblox gun game I worked on.</p>
             <ul class="feature-points">
-              <li>Settings menu with gameplay and graphics toggles</li>
-              <li>Unit configuration and placement interface</li>
-              <li>Player HUD wired to live game state</li>
+              <li>Free-for-all rounds with a live kill feed and leaderboard</li>
+              <li>Killed-by card showing the killer's weapon and skin</li>
+              <li>Revenge Nuke and Nuke All rewards, levels and ranks</li>
             </ul>
-            <span class="tags">UI · Settings · Unit systems · 1:44</span>
+            <span class="tags">Weapons · Combat · FFA · 0:54</span>
           </div>
         </article>
 
         <ul class="grid">
+          <li class="item" id="v-tower-defense">
+            <div class="player" data-video="R-YscgGAfmg" data-title="Tower Defense System">
+              <a class="player-poster" href="https://youtu.be/R-YscgGAfmg" target="_blank" rel="noreferrer" aria-label="Play Tower Defense System">
+                <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/R-YscgGAfmg/hqdefault.jpg" alt="Tower defense settings and player interface" width="480" height="360" /><span class="play" aria-hidden="true"></span>
+              </a>
+            </div>
+            <h3>Tower Defense System</h3>
+            <p>Settings, unit configuration and the player interface for a tower defense game.</p>
+            <span class="tags">UI · Settings · Unit systems · 1:44</span>
+          </li>
           <li class="item" id="v-golden-empire">
             <div class="player" data-video="O_ALmallG6E" data-title="Golden Empire Framework">
               <a class="player-poster" href="https://youtu.be/O_ALmallG6E" target="_blank" rel="noreferrer" aria-label="Play Golden Empire Framework">
@@ -204,23 +215,24 @@ Remotes.Swing.OnServerEvent:<span class="f">Connect</span>(<span class="k">funct
             <p>Each key press drives its own sound, animation and progression update.</p>
             <span class="tags">Input · Audio · 0:33</span>
           </li>
-          <li class="item live" id="live-game" data-roblox-experience="10537219160">
-            <div class="live-head">
-              <img loading="lazy" decoding="async" src="assets/hoverboard-obby-icon.png" alt="Obby But You're on a Hoverboard game icon" width="72" height="72" />
-              <div>
-                <p class="kicker">Live on Roblox</p>
-                <h3>Obby But You're on a Hoverboard</h3>
-              </div>
-            </div>
-            <dl class="live-stats" aria-live="polite">
-              <div><dt>Playing now</dt><dd data-roblox-stat="playing">—</dd></div>
-              <div><dt>Total visits</dt><dd data-roblox-stat="visits">—</dd></div>
-              <div><dt>Server size</dt><dd data-roblox-stat="maxPlayers">—</dd></div>
-            </dl>
-            <small class="live-note" data-roblox-updated>Game statistics load from Roblox.</small>
-            <a class="button button-plain" href="https://www.roblox.com/games/78558946831616/Obby-But-Youre-on-a-Hoverboard" target="_blank" rel="noreferrer">Play on Roblox</a>
-          </li>
         </ul>
+
+        <article class="live live-wide" id="live-game" data-roblox-experience="10537219160">
+          <div class="live-head">
+            <img loading="lazy" decoding="async" src="assets/hoverboard-obby-icon.png" alt="Obby But You're on a Hoverboard game icon" width="72" height="72" />
+            <div>
+              <p class="kicker">Live on Roblox</p>
+              <h3>Obby But You're on a Hoverboard</h3>
+            </div>
+          </div>
+          <dl class="live-stats" aria-live="polite">
+            <div><dt>Playing now</dt><dd data-roblox-stat="playing">—</dd></div>
+            <div><dt>Total visits</dt><dd data-roblox-stat="visits">—</dd></div>
+            <div><dt>Server size</dt><dd data-roblox-stat="maxPlayers">—</dd></div>
+          </dl>
+          <small class="live-note" data-roblox-updated>Game statistics load from Roblox.</small>
+          <a class="button button-plain" href="https://www.roblox.com/games/78558946831616/Obby-But-Youre-on-a-Hoverboard" target="_blank" rel="noreferrer">Play on Roblox</a>
+        </article>
       </section>
 
       <!-- ============ SKILLS ============ -->
@@ -234,7 +246,7 @@ Remotes.Swing.OnServerEvent:<span class="f">Connect</span>(<span class="k">funct
           <li>
             <h3>Combat &amp; weapons</h3>
             <p>Melee timing, server-side hit checks, guns, reloads and ammo HUDs.</p>
-            <a href="#v-combat">See Combat System</a>
+            <a href="#v-tapshot">See TAPSHOT</a>
           </li>
           <li>
             <h3>Economy &amp; inventory</h3>

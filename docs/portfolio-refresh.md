@@ -140,3 +140,9 @@ Checks run in headless Edge through Playwright at 320, 390 and 1440px:
 - no page errors.
 
 The direct games.roblox.com request is blocked by CORS on localhost, so the RoProxy fallback is used, as before. Previous files are saved in the session scratchpad only. The changes are not published to gh-pages.
+
+## TAPSHOT featured (1 December 2026)
+
+Added "Tapshot Gameplay" (`Aiewt3Y7_7k`, 0:54) as the featured project. It is unlisted on the @letriq channel, YouTube oEmbed accepts it and both thumbnail sizes return 200. The copy describes only what the video shows (free-for-all rounds, kill feed, killed-by card, Revenge Nuke / Nuke All, levels and ranks) and calls it commission work Sam worked on, without listing specific systems.
+
+Tower Defense moved into the grid, which now holds six videos in two full rows. The live hoverboard game card moved out of the grid into a full-width `.live-wide` card. TAPSHOT also leads the showcase arc, the demo count went from 6 to 7, and the Combat & weapons skill now links to TAPSHOT. Checked in Edge at 390px and 1440px: no overflow, no broken images, no page errors.
